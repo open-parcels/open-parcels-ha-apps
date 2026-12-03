@@ -4,6 +4,36 @@ Home Assistant shows this file when an update is offered. Each version names the
 commit it runs; the upstream history between two versions is on GitHub
 (`https://github.com/open-parcels/open-parcels/compare/<old>...<new>`).
 
+## 2.0.0.2
+
+Open Parcels `6f3823f` (compare `ea86927...6f3823f`).
+
+- New: the server runs as an unprivileged user
+- Breaking: a parcel can carry items of several orders (update the Open Parcels integration to 0.13.0 too)
+- New: installed providers and consumers run
+- New: a reminder before a return is due
+- New: a theme for every carrier
+- Fixed: a blocked request is never "not found" (providers 1.0.10)
+- New: choose which providers read an inbox's emails
+- Changed: provider logos come from the carrier's own address
+- New: the parcel timeline
+- New: "Usually arrives", learned from earlier parcels
+- Changed: one picture per parcel and order, made from its item pictures
+- Changed: one theme picker
+- Changed: the parcel page
+- New: the proof-of-delivery photo (providers 1.0.8)
+- New: Home's postcode for carriers that need it
+- Fixed: an order line appeared twice once it shipped
+- Changed: Amazon's courier map says why it gave no position
+- Fixed: Amazon's courier map was never read (providers 1.0.7)
+- Fixed: an Amazon line that shipped stood beside its shipment for six hours
+- Fixed: an order showed the bag icon although its parcels had item pictures
+- Fixed: "Carrier lookup: waiting for the carrier, not asked yet" on a parcel its own shop lists
+- Faster: sorting by expected delivery and deep order pages
+- Fixed: a shop's parcel appeared twice when its tracking number changed
+- Fixed: Amazon lines not yet shipped still appeared twice (providers 1.0.5)
+- Fixed: an Amazon line not yet shipped appeared twice (providers 1.0.4)
+
 ## 2.0.0.1
 
 Open Parcels `ea86927` (compare `34a60c0...ea86927`).
