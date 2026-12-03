@@ -1,6 +1,6 @@
 # Builds Open Parcels from a pinned commit of github.com/open-parcels/open-parcels like the
 # server's own image (esbuild bundle of the server plus only its native modules, no npm, npx or
-# corepack), minus tini (Home Assistant's init takes its place), the non-root user, the HEALTHCHECK
+# corepack), minus tini (Home Assistant's init takes its place), the HEALTHCHECK
 # (the HA app's watchdog takes its place) and Tailscale (Home Assistant has its own Tailscale HA
 # app, so the on-demand download of the server's entrypoint is not shipped either).
 # The base image is pinned by digest; bump it together with OPENPARCELS_REF.
@@ -47,4 +47,7 @@ ENV NODE_ENV=production \
     OPENPARCELS_INGRESS_PORT=8099 \
     OPENPARCELS_DATA_DIR=/data/open-parcels
 
+# Starts as root only to hand the data folder over, then runs the server as "node".
+COPY --chmod=755 run.sh /usr/local/bin/run.sh
+ENTRYPOINT ["/usr/local/bin/run.sh"]
 CMD ["node", "/app/server/dist/main.js"]
