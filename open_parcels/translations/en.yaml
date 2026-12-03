@@ -15,6 +15,14 @@ configuration:
     description: >-
       Don't ask carriers for updates between midnight and 6 in the morning. A value saved on Open
       Parcels' Settings page wins until reset there.
+  providers_remote:
+    name: Install from the internet
+    description: >-
+      Read the registry of providers and themes, and install and update them from git repositories.
+  providers_community:
+    name: Community providers
+    description: >-
+      Also list unreviewed providers found on GitHub.
 network:
   3000/tcp: >-
     Web UI and API for clients outside Home Assistant. Set a reader password first; the

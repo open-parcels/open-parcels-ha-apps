@@ -40,7 +40,11 @@ backup_exclude:
 options:
   log_level: info
   quiet_window: true
+  providers_remote: true
+  providers_community: true
 schema:
   log_level: list(fatal|error|warn|info|debug|trace)
   public_url: url?
   quiet_window: bool
+  providers_remote: bool?
+  providers_community: bool?
