@@ -36,6 +36,7 @@ backup_exclude:
   - "open-parcels/tiles"
   - "open-parcels/collages"
   - "open-parcels/backups"
+  - "open-parcels/logos"
 options:
   log_level: info
   quiet_window: true
