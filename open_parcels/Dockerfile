@@ -5,7 +5,7 @@
 # app, so the on-demand download of the server's entrypoint is not shipped either).
 # The base image is pinned by digest; bump it together with OPENPARCELS_REF.
 ARG NODE_IMAGE=node:26.13.1-slim@sha256:abe7e5a82b61a8ef67b315b85497c9e65173387ccf2f4a029248184b8e020be5
-ARG OPENPARCELS_REF=6f3823f057d174ca8308143a2c8c5ef41162fa2a
+ARG OPENPARCELS_REF=f07f9446be85d5adb926162004601a4e900abf5c
 
 FROM ${NODE_IMAGE} AS build
 ARG OPENPARCELS_REF

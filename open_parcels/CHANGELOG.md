@@ -4,6 +4,38 @@ Home Assistant shows this file when an update is offered. Each version names the
 commit it runs; the upstream history between two versions is on GitHub
 (`https://github.com/open-parcels/open-parcels/compare/<old>...<new>`).
 
+## 2.0.0.3
+
+Open Parcels `f07f944` (compare `6f3823f...f07f944`).
+
+- Fixed: the container filling its memory limit under many page loads
+- Added: "Enable theme" per carrier
+- Added: interactive API reference
+- Changed: menus beside a side rail
+- Changed: header menus redesigned; Connections is now Integrations
+- Added: Tailscale settings in the admin panel, applied live
+- Changed: the official providers are verified installs in the data folder
+- Fixed: auto-update never installs an older version
+- Fixed: carrier theme headers with German labels
+- Changed: carrier themes are verified installs in the data folder
+- Changed: live tracking stops after 8 hours out for delivery
+- Changed: real visitor addresses through the Home Assistant sidebar
+- Changed: live courier tracking every 30 s until the status changes
+- New: the web UI in Home Assistant's sidebar without the HA app
+- Fixed: times in browsers that hide their time zone
+- Fixed: distance while the courier map leaves out the position
+- New: themes with their own CSS
+- New: more languages
+- Changed: a shorter menu
+- Changed: providers and consumers are a grid
+- Changed: the Status page is a grid
+- Changed: relative times
+- New: "Check now" on a parcel's page
+- New: the street where the courier was
+- New: toasts for news
+- Changed: the Live Map shows only where a parcel is now
+- New: `parcel.updated` and `order.updated` for every change
+
 ## 2.0.0.2
 
 Open Parcels `6f3823f` (compare `ea86927...6f3823f`).
