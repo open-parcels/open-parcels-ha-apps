@@ -4,6 +4,12 @@ Home Assistant shows this file when an update is offered. Each version names the
 commit it runs; the upstream history between two versions is on GitHub
 (`https://github.com/open-parcels/open-parcels/compare/<old>...<new>`).
 
+## 2.0.0.9
+
+Open Parcels `0f1b577` (compare `d884364...0f1b577`).
+
+- Server changes without a changelog entry; see the compare range.
+
 ## 2.0.0.8
 
 Open Parcels `d884364` (compare `5172d31...d884364`).
