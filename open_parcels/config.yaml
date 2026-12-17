@@ -29,6 +29,9 @@ discovery:
 # Stop the HA app while Home Assistant backs it up: a copy of the live SQLite database (WAL mode) can
 # miss or tear the latest writes. The pause takes seconds and the HA app starts again by itself.
 backup: cold
+# Seconds Home Assistant waits for a stop before it kills the HA app. The server exits on its own
+# within 8 s (runs in flight get to save a renewed carrier sign-in); the default 10 s leaves no margin.
+timeout: 20
 # Caches refill themselves and database copies are backups already: keep them out of Home
 # Assistant backups.
 backup_exclude:
