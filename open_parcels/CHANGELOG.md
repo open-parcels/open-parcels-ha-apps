@@ -4,6 +4,45 @@ Home Assistant shows this file when an update is offered. Each version names the
 commit it runs; the upstream history between two versions is on GitHub
 (`https://github.com/open-parcels/open-parcels/compare/<old>...<new>`).
 
+## 2.0.0.10
+
+Open Parcels `7de1204` (compare `0f1b577...7de1204`).
+
+- HA app: Home Assistant waits 20 s for the server to stop (it saves what carrier runs read)
+  instead of killing it after 10 s; the docs explain the watchdog, that other apps can reach
+  port 3000 (set a reader password), the two provider options, and that backups hold sign-ins
+
+- Fixed: findings of the 2026-12-17 audit, first batch
+- Changed: the delivered list opens with the latest delivery first
+- Changed: you order the lookup services
+- Changed: every provider that accepts a number is asked (decision record 0008)
+- Added: push pings for apps
+- Added: speeds and distances
+- Added: Parcels (parcelsapp.com) as a fallback tracking service
+- Changed: a long timeline folds
+- Fixed: no map holes past zoom 14 with Borders & labels
+- Added: Universal Parcel Scraper as a fallback tracking service
+- Changed: the server says how a parcel travels
+- Added: speed at every point of the map
+- Added: "Recenter on every update"
+- Fixed: map dots are easy to hit
+- Fixed: map lines march at one speed
+- Changed: the server works out distances from home
+- Changed: finer map zoom, fullscreen, no blank tiles
+- Changed: archived parcels and orders leave the calendar
+- Changed: shared rules 2.0.0-dev.22
+- Fixed: renaming or unarchiving a parcel reaches other screens
+- Fixed: pictures of an order's other items on the parcel page
+- Fixed: the API reference page
+- Changed: the footer sits below the page
+- Added: declarative providers; 19 shops read their emails in them
+- Changed: provider kit helpers (audit items OP-110 … OP-114)
+- Fixed: old Amazon orders no longer read as ordered or shipped
+- Changed: the image carries no providers or themes
+- Changed: DHL & Deutsche Post are one provider
+- Changed: themes
+- Changed: the orders pages
+
 ## 2.0.0.9
 
 Open Parcels `0f1b577` (compare `d884364...0f1b577`).
