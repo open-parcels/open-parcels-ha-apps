@@ -4,6 +4,13 @@ Home Assistant shows this file when an update is offered. Each version names the
 commit it runs; the upstream history between two versions is on GitHub
 (`https://github.com/open-parcels/open-parcels/compare/<old>...<new>`).
 
+## 2.0.0.11
+
+Open Parcels `eacc6af` (compare `7de1204...eacc6af`).
+
+- Added: "more than N stops away"
+- Changed: an account's parcels are tracked without the account too
+
 ## 2.0.0.10
 
 Open Parcels `7de1204` (compare `0f1b577...7de1204`).
